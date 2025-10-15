@@ -93,7 +93,7 @@ Feel free to fork this project and customize it for your own portfolio!
 
 ## 📞 Contact
 
-- **Email**: vikrammengani19@gmail.com@
+- **Email**: vikrammengani19@gmail.com
 - **LinkedIn**: https://linkedin.com/in/vikrammengani/
 - **GitHub**: https://github.com/VikramMengani
 
